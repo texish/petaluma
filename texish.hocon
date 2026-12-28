@@ -1,0 +1,9 @@
+package { name = "petaluma", version = "1.0.0", license = "OFL-1.1", texish = "0.0.4" }
+typeface {
+  license = "fonts/Petaluma/OFL.txt"
+  script = "Zsym"
+  ligatures = "none"
+  faces = [
+    { file = "fonts/Petaluma/Petaluma.otf", style = "regular" }
+  ]
+}
